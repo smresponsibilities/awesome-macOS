@@ -32,6 +32,8 @@ A curated list of awesome macOS open source applications for macOS. This list co
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native macOS front end for batch video conversion, trimming, cropping, rotation, and merging; requires FFmpeg and ffprobe.
 - [ShotMap](https://github.com/ixiehao/ShotMap) - Native macOS app for turning videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
 
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop pet with animated mascots, custom pet creation, and optional coding-agent integration.
+
 ## Essentials
 
 - [Homebrew](https://brew.sh) - Install the Homebrew package manager.
